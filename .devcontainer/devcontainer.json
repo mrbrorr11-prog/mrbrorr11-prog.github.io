@@ -1,0 +1,2 @@
+{ "name": "quest-apk", "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
+  "postCreateCommand": "npm i -g @meta-quest/bubblewrap-cli" }
